@@ -248,3 +248,15 @@ Here is the gif:
 
 I hope to continue refining these ideas into something even more playable before the demo day, and to present the ideas to Pippin tomorrow to see what his thoughts are. Overall though, I am quite happy with how different this idea is from what we originally came up with. 
 
+## Journal 010 2026-1121-02
+
+### Recap From Last Week's Meeting with Pippin
+
+Our meeting with Pippin last week went particularly well, as we presented to him the various more experimental prototypes we had come up with while branching off from one another. He expressed appreciation for all of them, explaining that this was the right path, and that he thinks there is very little for us to do now other than getting user testing, and figuring out how to present our work.
+
+In fact, I briefly mentioned wanting to polish some things up before the final presentation and Pippin said something I found interesting. He warned me agaisnt doing so, explaining that this might cause the viewers to see it as a final project rather than a prototype. This could warp the impression of the work we are presenting and squeue the perception.
+
+Therefore, our group discussed more in depth on how we wanted to present. We had quite a few options, and wondered if we should go for something simple or more large-scale. We decided it would be fun to have a setup that viewers could walk through/passed, which would tell a story about what we wished to convey philosophically with our work. By using some larger monitors and smaller ones, we could put more emphasis on certain prototypes with the possibility of including small amounts of text. Moreover, we wanted to find a way to use a projector for the motion-sensor portion.
+
+### Still to do
+Even though we are nearing the end, I still have a tiny bit more ground to cover. Firstly, like the rest of the group, I would like to carry out some user testing with some of my peers in order to have more information before the presentation. And, despite Pippin's feedback, I would like to just do a TINY bit of polishing just to make it easier for the user testing, since I do find some of the prompts in my last prototype unclear. To avoid feedback on just the UI, I want to make it as clear as possible to allow the user testing to focus more on the ideas behind the concept.
