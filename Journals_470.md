@@ -248,7 +248,7 @@ Here is the gif:
 
 I hope to continue refining these ideas into something even more playable before the demo day, and to present the ideas to Pippin tomorrow to see what his thoughts are. Overall though, I am quite happy with how different this idea is from what we originally came up with. 
 
-## Journal 010 2026-1121-02
+## Journal 10 2026-12-02
 
 ### Recap From Last Week's Meeting with Pippin
 
